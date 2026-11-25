@@ -38,7 +38,7 @@ const GridColor = () => {
         // }
     }
 
-    console.log(arr, 'acitve')
+    console.log(arr, 'active')
     return (
         <div className='outer'>
             {data.map((row) => (

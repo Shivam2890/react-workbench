@@ -1,14 +1,9 @@
-import axios from 'axios'
-import React, { useState } from 'react'
+import React from 'react'
 
 const Curd = () => {
-    const [data, setData] = useState([])
-    const fetch = async () => {
-        const data = await axios('https://dummyjson.com/products')
-    }
-    return (
-        <div>Curd</div>
-    )
+  return (
+    <div>Curd</div>
+  )
 }
 
 export default Curd

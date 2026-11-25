@@ -18,6 +18,7 @@ import StarRating from './Namaste Dev/StarRating'
 import Curd from './Namaste Dev/Curd'
 import StarRating2 from './Namaste Dev/StarRating2'
 import GridColor from './mocks/GridColor'
+import RevCurd from './Review/RevCurd'
 
 const App = () => {
   return (
@@ -39,13 +40,15 @@ const App = () => {
       {/* <Pagination2 /> */}
       {/* <NamastePagination /> */}
       {/* <Accordian2 /> */}
+      <RevCurd />
 
 
       {/* <StarRating /> */}
       {/* <StarRating2 /> */}
       {/* <Curd /> */}
 
-      <GridColor />
+      {/* <GridColor /> */}
+
     </div>
   )
 }
