@@ -19,6 +19,8 @@ import Curd from './Namaste Dev/Curd'
 import StarRating2 from './Namaste Dev/StarRating2'
 import GridColor from './mocks/GridColor'
 import RevCurd from './Review/RevCurd'
+import Debounce2 from './customHook/Debounce2'
+import TodoComplete from './mocks/TodoComplete'
 
 const App = () => {
   return (
@@ -40,7 +42,9 @@ const App = () => {
       {/* <Pagination2 /> */}
       {/* <NamastePagination /> */}
       {/* <Accordian2 /> */}
-      <RevCurd />
+      {/* <RevCurd /> */}
+      {/* <Curd /> */}
+
 
 
       {/* <StarRating /> */}
@@ -48,6 +52,8 @@ const App = () => {
       {/* <Curd /> */}
 
       {/* <GridColor /> */}
+      {/* <Debounce2 /> */}
+      <TodoComplete />
 
     </div>
   )
